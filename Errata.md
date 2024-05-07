@@ -10,6 +10,7 @@
 
 | 頁 | 誤 | 正 |
 |:-----------|:-------------|:-------------|
+| 5章 p.174 式（5.10） | <img src="https://github.com/sg-nm/image-recognition/assets/17783053/37d9c154-16e5-435b-af65-da6a40c14013" width="184px"> | <img src="https://github.com/sg-nm/image-recognition/assets/17783053/ccb18cc3-84ea-4083-bfda-3b405762cfa7" width="184px">|
 | 5章 p.194 コード 5.2 | `# text: [batcj_size, seq_len]` | `# text: [batch_size, seq_len]` |
 | 7章 p.262 式（7.19） | <img src="https://github.com/sg-nm/image-recognition/assets/17783053/13a38115-505a-4282-889e-6ae33e8c5833" width="256px"> | <img src="https://github.com/sg-nm/image-recognition/assets/17783053/b32421ef-f074-4130-aa96-4094825265ee" width="284px">|
 | 8章 p.299 L.5 | ITCの損失関数（式（8.9）） | ITCの損失関数（式（8.7）） |
