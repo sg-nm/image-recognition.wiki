@@ -18,7 +18,8 @@
 | 5章 p.194 <br> コード 5.2 | `# text: [batcj_size, seq_len]` | `# text: [batch_size, seq_len]` |
 | 7章 p.262 <br> 式（7.19） | <img src="https://github.com/sg-nm/image-recognition/assets/17783053/13a38115-505a-4282-889e-6ae33e8c5833" width="256px"> | <img src="https://github.com/sg-nm/image-recognition/assets/17783053/b32421ef-f074-4130-aa96-4094825265ee" width="284px">|
 | 8章 p.299 <br> L.5 | ITCの損失関数（式（8.9）） | ITCの損失関数（式（8.7）） |
-| 8章 p.304 <br> 図8.12 | <img src="https://github.com/sg-nm/image-recognition/assets/17783053/b32f6e38-7572-4690-863e-a12462baa12a" width="128px"> | <img src="https://github.com/sg-nm/image-recognition/assets/17783053/2219e76f-694e-449a-9607-6344db1cbf02" width="128px"> |
+| 8章 p.304 <br> 図8.12 | <img src="https://github.com/sg-nm/image-recognition/assets/17783053/b32f6e38-7572-4690-863e-a12462baa12a" width="128px"> | <img src="https://github.com/user-attachments/assets/b3ab8257-eb89-45d9-8e38-8545a887f7d6" width="128px"> |
 | 8章 p.321 <br> 下からL.2 | InstructionBLIP | InstructBLIP |
 | 8章 p.325 <br> L.9 | 推論時は，アダプタf(・)内の | なお，ルータ機能をもたない通常のRepAdapter　f(・)を用いた場合， 推論時はアダプタ内の |
 | 8章 p.326 <br> L.8 | LAVIN | LaVIN |
+![Screenshot 2025-03-06 at 18 21 23]()
