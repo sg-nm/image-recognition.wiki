@@ -22,4 +22,3 @@
 | 8章 p.321 <br> 下からL.2 | InstructionBLIP | InstructBLIP |
 | 8章 p.325 <br> L.9 | 推論時は，アダプタf(・)内の | なお，ルータ機能をもたない通常のRepAdapter　f(・)を用いた場合， 推論時はアダプタ内の |
 | 8章 p.326 <br> L.8 | LAVIN | LaVIN |
-![Screenshot 2025-03-06 at 18 21 23]()
